@@ -2,9 +2,9 @@
 
 5월 셋째 목요일, 여러분을 세계 접근성 인식의 날(Global Accessibility Awareness Day, GAAD)에 초대합니다. 이 날의 목적은 디지털 접근성(웹, 소프트웨어, 모바일 등)과 장애가 있는 사용자들에 대해 이야기하고, 생각하고, 배우는 것입니다.
 
-## GAAD의 탄생
-
 접근성은 모든 사람이 디지털 세계에 참여할 수 있는 권리입니다. GAAD는 디자인, 개발, 사용성 커뮤니티와 기술 산업 종사자들이 디지털 접근성의 중요성을 인식하고, 이를 실천하도록 독려하는 날입니다.
+
+## GAAD의 탄생
 
 이 국제적 활동은 [Joe Devon의 블로그 글](https://mysqltalk.wordpress.com/2011/11/27/challenge-accessibility-know-how-needs-to-go-mainstream-with-developers-now/)에서 시작되었습니다. 그는 웹 개발자로서 접근성에 대한 지식의 부족함을 인정하며, 모든 개발자들이 함께 이 문제를 해결하자고 제안했습니다. 그의 이 아이디어는 토론토 출신의 접근성 전문가 Jennison Asuncion에게 우연히 발견되었고, 두 사람은 힘을 합쳐 GAAD를 창립했습니다.
 
