@@ -1,3 +1,5 @@
+# 성공 기준(검사 항목) 비교
+
 | 1   | 번호  | [원문](https://www.w3.org/TR/WCAG22/) | 레벨  | 논의 | [A11YKR 번역](https://a11ykr.github.io/wcag22/) | [KWCAG 2.2(반영)](https://a11ykr.github.io/kwcag22/) | [KWCAG 2.2 부속서 A](https://a11ykr.github.io/kwcag22/#wcag-21) (2.1기준) | [WCAG 2.1 번역](http://www.kwacc.or.kr/WAI/wcag21/) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2   | 1   | Percivable | \-  |     | 인식의 용이성 | 인식의 용이성 |     | 인식의 용이성 |
