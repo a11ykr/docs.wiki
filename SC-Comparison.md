@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1   | Percivable | \-  |     | 인식의 용이성 | 인식의 용이성 |     | 인식의 용이성 |
 | 1.1 | Text Alternatives | \-  |     | 대체 텍스트 | 대체 텍스트 |     | 대체 텍스트 |
-| 1.1.1 | Non-text Content | A   |     | 텍스트가 아닌 콘텐츠 | 적절한 대체 텍스트 제공 | 텍스트 아닌 콘텐츠 | 텍스트 아닌 콘텐츠 |
+| 1.1.1 | 🧐 Non-text Content | A   |     | 텍스트가 아닌 콘텐츠 | 적절한 대체 텍스트 제공 | 텍스트 아닌 콘텐츠 | 텍스트 아닌 콘텐츠 |
 | 1.2 | Time-based Media | \-  |     | 시간 기반 미디어 | 멀티미디어 대체수단 |     | 시간기반 미디어 |
 | 1.2.1 | Audio-only and Video-only (Prerecorded) | A   |     | 오디오 전용 및 비디오 전용(사전 녹음/녹화된) | 자막 제공 | 오디오 전용 및 비디오 전용 (사전 녹음된) | 오디오전용 및 비디오전용(사전 녹음/녹화된) |
 | 1.2.2 | Captions (Prerecorded) | A   |     | 자막 (사전 녹음된) | 자막 제공 | 자막 (사전 녹음된) | 자막(사전 녹음된) |
@@ -32,10 +32,10 @@
 | 1.4.7 | Low or No Background Audio | AAA |     | 낮은 배경음 또는 배경음 없음 |     | 낮거나 없는 배경음 | 낮은 배경음 또는 배경음 없음 |
 | 1.4.8 | Visual Presentation | AAA |     | 시각적 표현 |     | 시각적 표현 | 시각적 표현 |
 | 1.4.9 | Images of Text (No Exception) | AAA |     | 텍스트 이미지 (예외 없음) |     | 텍스트 이미지 (예외 없음) | 텍스트 이미지(예외 없음) |
-| 1.4.10 | Reflow | AA  |     | 재정렬 |     | 리플로우 | 재배치 |
+| 1.4.10 | 🧐 Reflow | AA  |     | 재정렬 |     | 리플로우 | 재배치 |
 | 1.4.11 | Non-text Contrast | AA  |     | 텍스트가 아닌 콘텐츠의 명도대비 |     | 텍스트가 아닌 콘텐 츠의 명도대비 | 텍스트 아닌 콘텐츠의 명도대비 |
 | 1.4.12 | Text Spacing | AA  |     | 텍스트 간격 |     | 글자 간격 | 텍스트 간격 |
-| 1.4.13 | Content on Hover or Focus | AA  |     | 마우스오버 혹은 키보드 초점을 받은 콘텐츠 |     | 호버 또는 초점을 받 은 콘텐츠 | 마우스 포인터로 가리키거나 키보드 포커스를 받은 콘텐츠 |
+| 1.4.13 | 🧐 Content on Hover or Focus | AA  |     | 마우스오버 혹은 키보드 초점을 받은 콘텐츠 |     | 호버 또는 초점을 받 은 콘텐츠 | 마우스 포인터로 가리키거나 키보드 포커스를 받은 콘텐츠 |
 | 2   | Operable | \-  |     | 운용의 용이성 | 운용의 용이성 |     | 운용의 용이성 |
 | 2.1 | Keyboard Accessible | \-  |     | 키보드 접근성 | 입력장치 접근성 |     | 키보드 접근성 |
 | 2.1.1 | Keyboard | A   |     | 키보드 | 키보드 사용 보장 | 키보드 | 키보드 |
@@ -48,7 +48,7 @@
 | 2.2.3 | No Timing | AAA |     | 시간 제한 없음 |     | 타이밍 제한 없음 | 시간제한 없음 |
 | 2.2.4 | Interruptions | AAA |     | 방해 금지 |     | 인터럽트 | 작업방해 금지 |
 | 2.2.5 | Re-authenticating | AAA |     | 재인증 |     | 재인증 | 재인증 |
-| 2.2.6 | Timeouts | AAA |     | 시간 초과(Timeouts) |     | 타임아웃 | 시간종료 |
+| 2.2.6 | 🧐 Timeouts | AAA |     | 시간 초과(Timeouts) |     | 타임아웃 | 시간종료 |
 | 2.3 | Seizures and Physical Reactions | \-  |     | 발작 및 신체 반응 | 광과민성 발작 예방 |     | 발작 및 신체적 반응 |
 | 2.3.1 | Three Flashes or Below Threshold | A   |     | 3회 또는 임계값 이하의 번쩍임 | 깜빡임과 번쩍임 사용 제한 | 3회 또는 임계값 미만 번쩍임 | 번쩍임을 3회 또는 임계값 이하로 설정 |
 | 2.3.2 | Three Flashes | AAA |     | 3회 번쩍임 |     | 3회 번쩍임 | 3회 번쩍임 |
@@ -60,36 +60,36 @@
 | 2.4.4 | Link Purpose (In Context) | A   |     | 링크 목적(맥락 상의) | 적절한 링크 텍스트 | 링크 목적 (문맥상) | 링크 목적(맥락에서) |
 | 2.4.5 | Multiple Ways | AA  |     | 다양한 방법 제공 |     | 다양한 방법 | 다양한 방법 |
 | 2.4.6 | Headings and Labels | AA  |     | 제목과 레이블 |     | 제목과 레이블 | 헤딩과 레이블 |
-| 2.4.7 | Focus Visible | AA  |     | 초점 시각화 |     | 보이는 초점 | 식별 가능한 포커스 |
+| 2.4.7 | 🧐 Focus Visible | AA  |     | 초점 시각화 |     | 보이는 초점 | 식별 가능한 포커스 |
 | 2.4.8 | Location | AAA |     | 위치 제공 |     | 위치  | 위치  |
 | 2.4.9 | Link Purpose (Link Only) | AAA |     | 링크 목적 (링크 단독) |     | 링크 목적 (링크만) | 링크 목적(링크만) |
 | 2.4.10 | Section Headings | AAA |     | 섹션 제목 |     | 절 제목 | 섹션(section) 헤딩 |
-| 2.4.11 | Focus Not Obscured (Minimum) | AA  |     | 초점 표시(최소) | 초점 이동과 표시 | \-  |     |
-| 2.4.12 | Focus Not Obscured (Enhanced) | AAA |     | 초점 표시(향상된) |     | \-  |     |
-| 2.4.13 | Focus Appearance | AA  |     | 초점 형태 |     | \-  |     |
+| 2.4.11 | 🧐 Focus Not Obscured (Minimum) | AA  |     | 초점 표시(최소) | 초점 이동과 표시 | \-  |     |
+| 2.4.12 | 🧐 Focus Not Obscured (Enhanced) | AAA |     | 초점 표시(향상된) |     | \-  |     |
+| 2.4.13 | 🧐 Focus Appearance | AA  |     | 초점 형태 |     | \-  |     |
 | 2.5 | Input Modalities | \-  |     | 입력 방식 | 입력 방식 |     | 입력 방식 |
 | 2.5.1 | Pointer Gestures | A   |     | 포인터 제스처 | 단일 포인터 입력 지원 | 포인터 제스처 | 포인터 제스처 |
 | 2.5.2 | Pointer Cancellation | A   |     | 포인터 입력 취소 | 포인터 입력 취소 | 포인터 취소 | 포인터 취소 |
 | 2.5.3 | Label in Name | A   |     | 이름 안의 레이블 | 레이블과 네임 | 레이블과 네임 | 네임(Name) 안의 레이블(Label) |
-| 2.5.4 | Motion Actuation | A   |     | 움직임 기반 실행 | 동작기반 작동 | 동작기반 작동 | 모션기반 작동 |
+| 2.5.4 | 🧐 Motion Actuation | A   |     | 움직임 기반 실행 | 동작기반 작동 | 동작기반 작동 | 모션기반 작동 |
 | 2.5.5 | Target Size (Enhanced) | AAA |     | 타겟 크기(향상된) |     | 타겟 크기 | 타겟(target) 크기 |
 | 2.5.6 | Concurrent Input Mechanisms | AAA |     | 동시 입력 메커니즘 |     | \-  | 동시 입력 메커니즘 |
-| 2.5.7 | Dragging Movements | AA  |     | 끌기(Dragging) 동작 |     | \-  |     |
+| 2.5.7 | 🧐 Dragging Movements | AA  |     | 끌기(Dragging) 동작 |     | \-  |     |
 | 2.5.8 | Target Size (Minimum) | AA  |     | 타겟 크기(최소) | 조작 가능 |     |     |
 | 3   | Understandable | \-  |     | 이해의 용이성 | 이해의 용이성 |     | 이해의 용이성 |
 | 3.1 | Readable | \-  |     | 가독성 | 가독성 |     | 가독성 |
 | 3.1.1 | Language of Page | A   |     | 페이지 언어 표시 | 기본 언어 표시 | 페이지의 언어 | 페이지의 언어 |
-| 3.1.2 | Language of Parts | AA  |     | 부분적인 언어 표시 |     | 특정 부분의 언어 | 특정 부분의 언어 |
+| 3.1.2 | 🧐 Language of Parts | AA  |     | 부분적인 언어 표시 |     | 특정 부분의 언어 | 특정 부분의 언어 |
 | 3.1.3 | Unusual Words | AAA |     | 생소한 단어 |     | 생소한 단어 | 생소한 단어 |
 | 3.1.4 | Abbreviations | AAA |     | 약어  |     | 약어  | 약어  |
 | 3.1.5 | Reading Level | AAA |     | 독해 수준 |     | 읽기 수준 | 독해 수준 |
 | 3.1.6 | Pronunciation | AAA |     | 발음  |     | 발음  | 발음  |
 | 3.2 | Predictable | \-  |     | 예측 가능성 | 예측 가능성 |     | 예측 가능성 |
-| 3.2.1 | On Focus | A   |     | 초점 활성 | 사용자 요구에 따른 실행 | 초점 시 | 포커스 시(On Focus) |
-| 3.2.2 | On Input | A   |     | 입력 활성 | 사용자 요구에 따른 실행 | 입력 시 | 입력 시(On Input) |
+| 3.2.1 | 🧐 On Focus | A   |     | 초점 활성 | 사용자 요구에 따른 실행 | 초점 시 | 포커스 시(On Focus) |
+| 3.2.2 | 🧐 On Input | A   |     | 입력 활성 | 사용자 요구에 따른 실행 | 입력 시 | 입력 시(On Input) |
 | 3.2.3 | Consistent Navigation | AA  |     | 일관된 탐색 |     | 일관된 내비게이션 | 일관된 네비게이션 |
 | 3.2.4 | Consistent Identification | AA  |     | 일관된 식별 |     | 일관된 식별 | 일관된 식별(Identification) |
-| 3.2.5 | Change on Request | AAA |     | 요구에 의한 변화 |     | 요구에 의한 변경 | 요구에 의한 변경 |
+| 3.2.5 | 🧐 Change on Request | AAA |     | 요구에 의한 변화 |     | 요구에 의한 변경 | 요구에 의한 변경 |
 | 3.2.6 | Consistent Help | A   |     | 일관된 도움말 | 찾기 쉬운 도움 정보 | \-  |     |
 | 3.3 | Input Assistance | \-  |     | 입력 지원 | 입력 도움 |     | 입력 지원 |
 | 3.3.1 | Error Identification | A   |     | 오류 식별 | 오류 정정 | 오류 식별 | 오류 식별 |
@@ -98,7 +98,7 @@
 | 3.3.4 | Error Prevention (Legal, Financial, Data) | AA  |     | 오류 예방 (법률, 금융, 데이터) |     | 오류 방지(법, 금융, 데이터) | 오류 예방(법률, 금융, 데이터) |
 | 3.3.5 | Help | AAA |     | 도움말 |     | 도움  | 도움말(Help) |
 | 3.3.6 | Error Prevention (All) | AAA |     | 오류 예방 (전체) |     | 오류 방지 (모든 경 우) | 오류 예방(전체) |
-| 3.3.7 | Redundant Entry | A   |     | 중복 입력 | 반복 입력 정보 |     |     |
+| 3.3.7 | 🧐 Redundant Entry | A   |     | 중복 입력 | 반복 입력 정보 |     |     |
 | 3.3.8 | Accessible Authentication (Minimum) | AA  |     | 접근 가능한 인증(최소) | 접근 가능한 인증 |     |     |
 | 3.3.9 | Accessible Authentication (Enhanced) | AAA |     | 접근 가능한 인증(향상된) |     |     |     |
 | 4   | Robust | \-  |     | 견고성 | 견고성 |     | 견고성 |
