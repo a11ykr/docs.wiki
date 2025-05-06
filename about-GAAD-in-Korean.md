@@ -1,7 +1,7 @@
 - [ ] [이 문서 개선에 대한 논의](https://github.com/a11ykr/docs/issues/2)를 진행 중.
 - [x] 4월 21일 - 초안 작성.
-- [x] 5월 2일 - [reyoucat](https://github.com/reyoucat)의 제안 버전으로 업데이트.
-- [x] 5월 6일 - [resistan](https://github.com/resistan)의 제안 버전으로 업데이트.
+- [x] 5월 2일 - [reyoucat](https://github.com/reyoucat)의 [제안 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2844924869)으로 업데이트.
+- [x] 5월 6일 - [resistan](https://github.com/resistan)의 [제안 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2853558160)으로 업데이트.
 
 # 세계 접근성 인식의 날을 소개합니다
 세계 접근성 인식의 날(Global Accessibility Awareness Day, GAAD)은 매년 5월 셋째 목요일에 열리는 행사입니다. GAAD의 목적은 모든 사람이 디지털 접근성 및 포용성에 대해 이야기하고, 생각하고, 배우도록 알리는 것입니다. 이는 전 세계 10억 명 이상의 장애 인구를 위한 것입니다.
