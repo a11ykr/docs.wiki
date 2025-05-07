@@ -1,8 +1,9 @@
-- [ ] [이 문서 개선에 대한 논의](https://github.com/a11ykr/docs/issues/2)를 진행 중.
 - [x] 4월 21일 - 초안 작성.
 - [x] 5월 2일 - [reyoucat](https://github.com/reyoucat)의 [제안 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2844924869)으로 업데이트.
 - [x] 5월 6일 - [resistan](https://github.com/resistan)의 [제안 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2853558160)으로 업데이트.
 - [x] 5월 7일 - [Sooamazing](https://github.com/Sooamazing)의 [제안](https://github.com/a11ykr/docs/issues/2#issuecomment-2855090366) 반영.
+- [ ] [이 문서 개선에 대한 논의](https://github.com/a11ykr/docs/issues/2) 종료.
+- [ ] GAAD 재단에 추가 요청 메일 발송.
 
 # 한국어
 ## 세계 접근성 인식의 날을 소개합니다
