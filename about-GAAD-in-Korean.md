@@ -3,8 +3,8 @@
 - [x] 5월 6일 - [resistan](https://github.com/resistan)의 [제안 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2853558160)으로 업데이트.
 - [x] 5월 7일 - [Sooamazing](https://github.com/Sooamazing)의 [제안](https://github.com/a11ykr/docs/issues/2#issuecomment-2855090366) 반영.
 - [x] 5월 8일 - [맞춤법 및 표현 정리한 버전](https://github.com/a11ykr/docs/issues/2#issuecomment-2862488581) 및 [reyoucat](https://github.com/reyoucat), [Sooamazing](https://github.com/Sooamazing) 의견 반영.
-- [ ] [이 문서 개선에 대한 논의](https://github.com/a11ykr/docs/issues/2) 종료(5월 8일 오후 10시경으로 예정)
-- [ ] GAAD 재단에 추가 요청 메일 발송.
+- [x] [이 문서 개선에 대한 논의](https://github.com/a11ykr/docs/issues/2) 종료(5월 8일 오후 10시경으로 예정)
+- [x] GAAD 재단에 추가 요청 메일 발송.
 
 * * *
 
