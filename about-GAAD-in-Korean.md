@@ -13,7 +13,7 @@
 세계 접근성 인식의 날(Global Accessibility Awareness Day, GAAD)은 매년 5월 셋째 목요일에 열리는 행사입니다. GAAD의 목적은 모든 사람이 디지털 접근성과 포용성에 대해 이야기하고, 생각하고, 배우고, 이를 실천하도록 알리는 것입니다.
 
 ## GAAD 재단
-이 세계적인 활동은[Joe Devon의 블로그 글](https://mysqltalk.wordpress.com/2011/11/27/challenge-accessibility-know-how-needs-to-go-mainstream-with-developers-now/)에서 시작되었습니다. Joe Devon은 자신을 포함한 많은 개발자가 접근성에 대해 잘 알지 못하는 현실을 지적했고, 접근성 환경을 개선하기 위한 활동을 제안했습니다. 캐나다 토론토의 접근성 전문가 Jennison Asuncion이 우연히 이 글을 보았고, 그 계기로 현재의 GAAD가 출범하게 되었습니다.
+이 세계적인 활동은 [Joe Devon의 블로그 글](https://mysqltalk.wordpress.com/2011/11/27/challenge-accessibility-know-how-needs-to-go-mainstream-with-developers-now/)에서 시작되었습니다. Joe Devon은 자신을 포함한 많은 개발자가 접근성에 대해 잘 알지 못하는 현실을 지적했고, 접근성 환경을 개선하기 위한 활동을 제안했습니다. 캐나다 토론토의 접근성 전문가 Jennison Asuncion이 우연히 이 글을 보았고, 그 계기로 현재의 GAAD가 출범하게 되었습니다.
 
 GAAD의 10주년을 기념하여 2021년에 GAAD 재단이 설립되었으며, 재단의 임무는 기술 및 디지털 제품 개발 문화에서 접근성을 핵심 요구사항으로 포함하도록 변화시키는 것입니다.
 
