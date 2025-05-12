@@ -6,4 +6,4 @@
   * [번역 용어 정리](https://github.com/a11ykr/docs/wiki/%EB%B2%88%EC%97%AD-%EC%9A%A9%EC%96%B4-%EC%A0%95%EB%A6%AC)
     * [성공기준(검사항목) 번역 비교](https://github.com/a11ykr/docs/wiki/SC-Comparison)
 * 완료
-  * [GAAD 한국어 소개글을 만들어 봅시다.](https://github.com/a11ykr/docs/wiki/about-GAAD-in-Korean)
+  * [GAAD 한국어 소개글 작성](https://github.com/a11ykr/docs/wiki/about-GAAD-in-Korean)
